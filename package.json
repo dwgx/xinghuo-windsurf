@@ -1,0 +1,28 @@
+{
+  "name": "xinghuowindsurf",
+  "version": "8.4.8",
+  "description": "xinghuo-windsurf - 自动化管理 Windsurf 账号，支持批量注册、账号切换、到期提醒等功能",
+  "main": "main.js",
+  "author": "xinghuo",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "check": "node scripts/syntax-check.js"
+  },
+  "devDependencies": {
+    "electron": "26.6.10"
+  },
+  "dependencies": {
+    "axios": "^0.27.2",
+    "cheerio": "^1.0.0-rc.12",
+    "chrome-launcher": "^1.1.2",
+    "dunder-proto": "^1.0.1",
+    "imap": "^0.8.19",
+    "lucide": "^0.555.0",
+    "mailparser": "^3.6.5",
+    "puppeteer": "^21.11.0",
+    "puppeteer-real-browser": "^1.4.4",
+    "sql.js": "^1.10.3",
+    "uuid": "^9.0.1"
+  }
+}

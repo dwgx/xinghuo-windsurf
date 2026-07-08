@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out/
+*.log
+.DS_Store
+Thumbs.db
+
+# Electron / build artifacts
+*.asar
+*.7z
+
+# runtime user data
+data/
+*.local
